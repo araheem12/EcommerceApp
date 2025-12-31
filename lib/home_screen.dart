@@ -1,6 +1,11 @@
-import 'package:ecommerceapp/view_models/appbar.dart';
-import 'package:ecommerceapp/view_models/featuring.dart';
-import 'package:ecommerceapp/view_models/search_bar.dart';
+import 'package:ecommerceapp/controllers/carouselimage_controller.dart';
+import 'package:ecommerceapp/controllers/categories_controller.dart';
+import 'package:ecommerceapp/views/appbar_view.dart';
+import 'package:ecommerceapp/views/carouselImage_view.dart';
+import 'package:ecommerceapp/views/categories_view.dart';
+import 'package:ecommerceapp/views/dealcontainer_view.dart';
+import 'package:ecommerceapp/views/featuring_view.dart';
+import 'package:ecommerceapp/views/searchbar_view.dart';
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -11,6 +16,20 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
+  final CategoriesController categoriesController = CategoriesController();
+  final CarouselImageController carouselImageController =
+      CarouselImageController();
+  final PageController controller = PageController();
+  final Duration duration = Duration();
+
+  String formatTimeDuration() {
+    final int hour = DateTime.now().hour;
+    final minutes = DateTime.now().minute;
+    final seconds = DateTime.now().second;
+
+    return '${hour}h ${minutes}m ${seconds}s remaining';
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -18,20 +37,26 @@ class _HomeScreenState extends State<HomeScreen> {
       appBar: AppBar(title: const Text('Home Screen'), centerTitle: true),
       body: Padding(
         padding: const EdgeInsets.all(16.0),
-        child: 
-        SingleChildScrollView(
+        child: SingleChildScrollView(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
-              AppBarMenu(),
+              AppBarMenuViewView(),
               SizedBox(height: 16),
               Padding(
                 padding: const EdgeInsets.all(10.0),
                 child: Column(
                   children: [
-                    SearchBarMenu(),
+                    SearchBarMenuView(),
                     SizedBox(height: 16),
-                    Featuring(),
+                    FeaturingView(),
+                    SizedBox(height: 16),
+                    CategoriesView(categoriesController: categoriesController),
+                    CarouselIndicator(
+                      carouselImageController: carouselImageController,
+                    ),
+                    SizedBox(height: 16),
+                    DealcontainerView(),
                   ],
                 ),
               ),
@@ -42,4 +67,3 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 }
-

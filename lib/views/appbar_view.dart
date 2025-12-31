@@ -2,8 +2,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-class AppBarMenu extends StatelessWidget {
-  const AppBarMenu({
+class AppBarMenuViewView extends StatelessWidget {
+  const AppBarMenuViewView({
     super.key,
   });
 

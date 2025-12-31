@@ -1,8 +1,8 @@
 
 import 'package:flutter/material.dart';
 
-class Featuring extends StatelessWidget {
-  const Featuring({
+class FeaturingView extends StatelessWidget {
+  const FeaturingView({
     super.key,
   });
 
@@ -65,7 +65,11 @@ class Featuring extends StatelessWidget {
             ),
           ),
            Container(
+                            padding: EdgeInsets.symmetric(horizontal:  8.0,vertical: 4), 
+
             decoration: BoxDecoration(
+              color:                     Color.fromARGB(255, 255, 255, 255),
+              borderRadius: BorderRadius.circular(6.0),
               boxShadow:[
                 BoxShadow(
                   offset: Offset(1, 1 ),
@@ -75,20 +79,7 @@ class Featuring extends StatelessWidget {
                 ),
               ]
             ),
-             child: ElevatedButton(
-              onPressed: () {
-                print('sorting');
-              },
-              style: ElevatedButton.styleFrom(
-                backgroundColor:
-                    Color.fromARGB(255, 255, 255, 255),
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(8.0),
-                ),
-                // Add some padding to control button size better
-                padding: EdgeInsets.symmetric(horizontal: 8.0), 
-              ),
-              child: Row(
+             child: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Text('Filter', style: TextStyle(color: Color(0XFF000000))),
@@ -96,7 +87,7 @@ class Featuring extends StatelessWidget {
                   ImageIcon(AssetImage('assets/sort/Vector.png'),color: Color(0XFF232327),)
                 ],
               ),
-                       ),
+                    
            ),
         ],
       ),

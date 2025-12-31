@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 
-class SearchBarMenu extends StatefulWidget {
-  const SearchBarMenu({super.key});
+class SearchBarMenuView extends StatefulWidget {
+  const SearchBarMenuView({super.key});
 
   @override
-  State<SearchBarMenu> createState() => _SearchBarMenuState();
+  State<SearchBarMenuView> createState() => _SearchBarMenuViewState();
 }
 
-class _SearchBarMenuState extends State<SearchBarMenu> {
+class _SearchBarMenuViewState extends State<SearchBarMenuView> {
   TextEditingController textController = TextEditingController();
   bool isMicOn = false;
 
