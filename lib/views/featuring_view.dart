@@ -39,7 +39,7 @@ class FeaturingView extends StatelessWidget {
             ),
             child: ElevatedButton(
               onPressed: () {
-                print('sorting');
+                //print('sorting');
               },
               style: ElevatedButton.styleFrom(
                 backgroundColor:

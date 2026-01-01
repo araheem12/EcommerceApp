@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class PromoBannerView extends StatelessWidget {
-  PromoBannerView({super.key});
+  const PromoBannerView({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -16,7 +16,7 @@ class PromoBannerView extends StatelessWidget {
       child: Row(
         children: [
           /// LEFT IMAGE + DECORATION
-          Container(
+          SizedBox(
             height: 150,
             width: 130,
             child: Stack(

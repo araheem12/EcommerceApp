@@ -9,7 +9,7 @@ class TrendingproductsView extends StatelessWidget {
     final month = DateTime.now().month;
     final year = DateTime.now().year;
 
-    return 'Last Date ${day}/${month}/${year} ';
+    return 'Last Date $day/$month/$year ';
   }
 
   @override

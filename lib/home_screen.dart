@@ -1,4 +1,3 @@
-import 'package:ecommerceapp/controllers/sales_collection_controller.dart';
 import 'package:ecommerceapp/views/normalsaleitem_view.dart';
 import 'package:ecommerceapp/views/promobanner_view.dart';
 import 'package:ecommerceapp/views/saleitem_view.dart';
@@ -25,12 +24,8 @@ class _HomeScreenState extends State<HomeScreen> {
   final CategoriesController categoriesController = CategoriesController();
   final CarouselImageController carouselImageController =
       CarouselImageController();
-  final SalesCollectionController salesCollectionController =
-      SalesCollectionController();
-  final PageController controller = PageController();
-  final Duration duration = Duration();
-  double rating = 0.0;
-
+  
+  
   @override
   Widget build(BuildContext context) {
     return Scaffold(

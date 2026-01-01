@@ -15,7 +15,7 @@ class AppBarMenuViewView extends StatelessWidget {
         children: [
           GestureDetector(
             onTap: () {
-              print('From c1');
+              //print('From c1');
             },
             child: SvgPicture.asset(
               'assets/first_row/c1.svg',
@@ -26,7 +26,7 @@ class AppBarMenuViewView extends StatelessWidget {
           SizedBox(width: 83.5,),
            GestureDetector(
             onTap: () {
-              print('From c2');
+              //print('From c2');
             },
             child: SvgPicture.asset(
               'assets/first_row/c2.svg',
@@ -37,7 +37,7 @@ class AppBarMenuViewView extends StatelessWidget {
            SizedBox(width: 83.5,),
            GestureDetector(
             onTap: () {
-              print('From c3');
+              //print('From c3');
             },
             child: Image(image: AssetImage('assets/first_row/c3.png'),
               

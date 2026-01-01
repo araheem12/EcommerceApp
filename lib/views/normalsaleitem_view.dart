@@ -1,7 +1,5 @@
 import 'package:ecommerceapp/controllers/normal_sales_item_controller.dart';
-import 'package:ecommerceapp/controllers/sales_collection_controller.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_rating/flutter_rating.dart';
 
 class NormalSaleitemView extends StatefulWidget {
   const NormalSaleitemView({super.key});
