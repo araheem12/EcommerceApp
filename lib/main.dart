@@ -17,6 +17,7 @@ class MyApp extends StatelessWidget {
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
         fontFamily: 'Montserrat',
       ),
+      debugShowCheckedModeBanner: false,
       home: HomeScreen(),
     );
   }

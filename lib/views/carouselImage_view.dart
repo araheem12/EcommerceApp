@@ -4,7 +4,7 @@ import 'package:carousel_slider/carousel_slider.dart';
 import 'package:ecommerceapp/controllers/carouselimage_controller.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 class CarouselIndicator extends StatefulWidget {
-  CarouselIndicator({super.key, required this.carouselImageController});
+  const CarouselIndicator({super.key, required this.carouselImageController});
   final CarouselImageController carouselImageController;
 
   @override
@@ -76,13 +76,11 @@ void initState() {
                             children: [
                               Padding(
                                 padding: const EdgeInsets.all(6.0),
-                                child: Container(
-                                  child: Text(
-                                    widget.carouselImageController
-                                        .carouselImages[itemIndex]
-                                        .buttonText,
-                                    style: carouselButtonTextStyle,
-                                  ),
+                                child: Text(
+                                  widget.carouselImageController
+                                      .carouselImages[itemIndex]
+                                      .buttonText,
+                                  style: carouselButtonTextStyle,
                                 ),
                               ),
                               carouselButtonIconStyle,
