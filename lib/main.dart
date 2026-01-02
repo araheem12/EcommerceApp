@@ -1,6 +1,8 @@
-import 'package:ecommerceapp/home_screen.dart';
+import 'package:ecommerceapp/views/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+
+import 'views/customnavbar.view.dart';
 void main() {
   runApp(const MyApp());
 }
@@ -18,8 +20,7 @@ class MyApp extends StatelessWidget {
         fontFamily: 'Montserrat',
       ),
       debugShowCheckedModeBanner: false,
-      home: HomeScreen(),
+      home: CustomNavBarScreen(),
     );
   }
 }
-

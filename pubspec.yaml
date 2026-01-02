@@ -72,6 +72,9 @@ flutter:
     - assets/speacial offer/
     - assets/banner/
     - assets/normal_saleitem/
+    - assets/summer_sale/
+    - assets/Sponsers/
+    - assets/nav_icons/
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see
