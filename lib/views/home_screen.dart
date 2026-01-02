@@ -59,6 +59,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       CategoriesView(
                         categoriesController: categoriesController,
                       ),
+                      SizedBox(height: 16),
                       CarouselIndicator(
                         carouselImageController: carouselImageController,
                       ),
@@ -74,7 +75,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       TrendingproductsView(),
                        SizedBox(height: 16),
                        NormalSaleitemView(),
-                       //,
+                        SizedBox(height: 16,),
                        SummerSaleView(),
                        SizedBox(height: 16,),
                        SaleItemView(sponserImages: sponserImages, heading: heading, sale: sale),

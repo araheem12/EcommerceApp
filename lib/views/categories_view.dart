@@ -12,9 +12,14 @@ class CategoriesView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      height: 87,
+    return Container(
+      height: 89,
       //width: double.infinity,
+      padding: EdgeInsets.all(8),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(10),
+        color: Color(0XFFFFFFFF)
+      ),
       child: ListView.builder(
         scrollDirection: Axis.horizontal,
         //physics: NeverScrollableScrollPhysics(),

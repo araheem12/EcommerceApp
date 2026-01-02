@@ -58,26 +58,39 @@ class TrendingproductsView extends StatelessWidget {
               ],
             ),
           ),
-          InkWell(
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              crossAxisAlignment: CrossAxisAlignment.end,
-              children: [
-                Text(
-                  'Vew All',
-                  style: TextStyle(
-                    fontWeight: FontWeight.w600,
-                    fontSize: 12,
-                    color: Color(0XFFFFFFFF),
-                  ),
+          Container(
+            height: 23,
+            width: 79,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(4.0),
+              border: Border.all(
+                color: Color(0XFFFFFFFF),
+                
+              )
+            ),
+            child: InkWell(
+              child: Center(
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  children: [
+                    Text(
+                      'Vew All',
+                      style: TextStyle(
+                        fontWeight: FontWeight.w600,
+                        fontSize: 12,
+                        color: Color(0XFFFFFFFF),
+                      ),
+                    ),
+                    SizedBox(width: 4.0),
+                    Icon(
+                      Icons.arrow_forward,
+                      size: 16.0,
+                      color: Color(0XFFFFFFFF),
+                    ),
+                  ],
                 ),
-                SizedBox(width: 6.0),
-                Icon(
-                  Icons.arrow_forward,
-                  size: 16.0,
-                  color: Color(0XFFFFFFFF),
-                ),
-              ],
+              ),
             ),
           ),
         ],

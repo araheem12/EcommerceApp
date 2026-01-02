@@ -17,10 +17,18 @@ class AppBarMenuViewView extends StatelessWidget {
             onTap: () {
               //print('From c1');
             },
-            child: SvgPicture.asset(
-              'assets/first_row/c1.svg',
-              width: 24,
-              height: 24,
+            child: Container(
+              height: 36,
+              width: 32,
+              decoration: BoxDecoration(
+                color: Color.fromARGB(255, 255, 255, 255),
+                borderRadius: BorderRadius.circular(32)
+              ),
+              child: SvgPicture.asset(
+                'assets/first_row/c1.svg',
+                width: 24,
+                height: 24,
+              ),
             ),
           ),
           SizedBox(width: 83.5,),
@@ -39,7 +47,7 @@ class AppBarMenuViewView extends StatelessWidget {
             onTap: () {
               //print('From c3');
             },
-            child: Image(image: AssetImage('assets/first_row/c3.png'),
+            child: Image(image: AssetImage('assets/first_row/c3.png'),height: 35,
               
             ),
           ),

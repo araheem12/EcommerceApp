@@ -22,6 +22,7 @@ class PromoBannerView extends StatelessWidget {
             child: Stack(
               children: [
                 //Positioned(child: child),
+                
                 Padding(
                   padding: const EdgeInsets.fromLTRB(2.0, 0.0, 0.0, 0.0),
                   child: Image.asset('assets/banner/sprinkles.png'),

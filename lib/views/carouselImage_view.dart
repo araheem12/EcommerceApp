@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:ecommerceapp/controllers/carouselimage_controller.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
+
 class CarouselIndicator extends StatefulWidget {
   const CarouselIndicator({super.key, required this.carouselImageController});
   final CarouselImageController carouselImageController;
@@ -13,13 +14,14 @@ class CarouselIndicator extends StatefulWidget {
 
 class _CarouselIndicatorState extends State<CarouselIndicator> {
   @override
-void initState() {
-  super.initState();
-}
+  void initState() {
+    super.initState();
+  }
+
   int activeIndex = 0;
   @override
   Widget build(BuildContext context) {
-      return Column(
+    return Column(
       children: [
         CarouselSlider.builder(
           itemCount: widget.carouselImageController.carouselImages.length,
@@ -32,7 +34,8 @@ void initState() {
                     borderRadius: BorderRadius.circular(12.0),
                     image: DecorationImage(
                       image: AssetImage(
-                        widget.carouselImageController
+                        widget
+                            .carouselImageController
                             .carouselImages[itemIndex]
                             .imagePath,
                       ),
@@ -47,19 +50,22 @@ void initState() {
 
                       children: [
                         Text(
-                          widget.carouselImageController
+                          widget
+                              .carouselImageController
                               .carouselImages[itemIndex]
                               .heading,
                           style: carouelHeadingStyle,
                         ),
                         Text(
-                          widget.carouselImageController
+                          widget
+                              .carouselImageController
                               .carouselImages[itemIndex]
                               .title,
                           style: carouselTitleStyle,
                         ),
                         Text(
-                          widget.carouselImageController
+                          widget
+                              .carouselImageController
                               .carouselImages[itemIndex]
                               .subtitle,
                           style: carouselTitleStyle,
@@ -72,19 +78,28 @@ void initState() {
                             color: const Color(0XFFff8ea2),
                             borderRadius: BorderRadius.circular(6.0),
                           ),
-                          child: Row(
-                            children: [
-                              Padding(
-                                padding: const EdgeInsets.all(6.0),
-                                child: Text(
-                                  widget.carouselImageController
-                                      .carouselImages[itemIndex]
-                                      .buttonText,
-                                  style: carouselButtonTextStyle,
+                          child: Container(
+                            decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(6),
+                              border: Border.all(
+                                color: Color(0XFFFFFFFF)
+                              )
+                            ),
+                            child: Row(
+                              children: [
+                                Padding(
+                                  padding: const EdgeInsets.all(6.0),
+                                  child: Text(
+                                    widget
+                                        .carouselImageController
+                                        .carouselImages[itemIndex]
+                                        .buttonText,
+                                    style: carouselButtonTextStyle,
+                                  ),
                                 ),
-                              ),
-                              carouselButtonIconStyle,
-                            ],
+                                carouselButtonIconStyle,
+                              ],
+                            ),
                           ),
                         ),
                       ],
@@ -99,8 +114,7 @@ void initState() {
             aspectRatio: 16 / 9,
             autoPlayCurve: Curves.fastOutSlowIn,
             enableInfiniteScroll: true,
-            onPageChanged: (index, reason) 
-            => setState(() {
+            onPageChanged: (index, reason) => setState(() {
               activeIndex = index;
             }),
             autoPlayAnimationDuration: Duration(milliseconds: 1300),
@@ -108,21 +122,20 @@ void initState() {
           ),
         ),
         SizedBox(height: 16.0),
-       AnimatedSmoothIndicator(
-  activeIndex: activeIndex, // ✅ FIXED
-  curve: Curves.easeInOut,
-  count: widget.carouselImageController.carouselImages.length,
-  effect: SlideEffect(
-    dotHeight: 9.0,
-    dotWidth: 9.0,
-    activeDotColor: Color(0XFFff8ea2),
-    dotColor: Color(0XFFD9D9D9),
-    radius: 9.0,
-    spacing: 4.0,
-  ),
-),
-
+        AnimatedSmoothIndicator(
+          activeIndex: activeIndex,
+          curve: Curves.easeInOut,
+          count: widget.carouselImageController.carouselImages.length,
+          effect: SlideEffect(
+            dotHeight: 9.0,
+            dotWidth: 9.0,
+            activeDotColor: Color(0XFFff8ea2),
+            dotColor: Color(0XFFD9D9D9),
+            radius: 9.0,
+            spacing: 4.0,
+          ),
+        ),
       ],
     );
   }
-  }
+}

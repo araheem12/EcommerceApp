@@ -1,63 +1,56 @@
-
 import 'package:flutter/material.dart';
 
 class SpecialOffersView extends StatelessWidget {
-  const SpecialOffersView({
-    super.key,
-  });
+  const SpecialOffersView({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Container(
       height: 84,
-      width: 343,
-      decoration: BoxDecoration(color: Color(0XFFFFFFFF)),
+      width: double.infinity,
+      padding: const EdgeInsets.all(5),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(8),
+      ),
       child: Row(
+        crossAxisAlignment: CrossAxisAlignment.center,
         children: [
+          /// LEFT IMAGE
           Image.asset(
             'assets/speacial offer/speacialoffer.png',
             height: 60,
             width: 75,
+            fit: BoxFit.contain,
           ),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(
-              24.0,
-              0.0,
-              0.0,
-              0.0,
-            ),
+    
+          const SizedBox(width: 16),
+    
+          /// TEXT CONTENT
+          Expanded(
             child: Column(
-              mainAxisAlignment: MainAxisAlignment.start,
-    
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(
-                    0.0,
-                    8.0,
-                    32.0,
-                    7.0,
-                  ),
-                  child: Row(
-                    mainAxisAlignment:
-                        MainAxisAlignment.spaceBetween,
-                    children: [
-                      Text(
-                        'Special Offers',
-                        style: TextStyle(
-                          fontWeight: FontWeight.w500,
-                          fontSize: 16,
-                        ),
+                Row(
+                  children: [
+                    const Text(
+                      'Special Offers',
+                      style: TextStyle(
+                        fontWeight: FontWeight.w500,
+                        fontSize: 16,
                       ),
-                      SizedBox(width: 8),
-                      Image.asset(
-                        'assets/speacial offer/😱.png',
-                      ),
-                    ],
-                  ),
+                    ),
+                    const SizedBox(width: 6),
+                    Image.asset(
+                      'assets/speacial offer/😱.png',
+                      height: 18,
+                    ),
+                  ],
                 ),
-    
-                Text(
-                  'We make sure you get the\n offer you need at best prices',
+                const SizedBox(height: 4),
+                const Text(
+                  'We make sure you get the\noffer you need at best prices',
                   style: TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.w300,

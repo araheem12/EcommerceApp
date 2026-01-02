@@ -29,6 +29,7 @@ class DealcontainerView extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+                SizedBox(height: 1,),
                 Text(
                   'Deal of the Day',
                   style: TextStyle(
@@ -37,7 +38,7 @@ class DealcontainerView extends StatelessWidget {
                     color: Color(0XFFFFFFFF),
                   ),
                 ),
-                SizedBox(height: 6.0),
+                SizedBox(height: 8.0),
                 InkWell(
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -59,26 +60,42 @@ class DealcontainerView extends StatelessWidget {
             ),
           ),
           InkWell(
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              crossAxisAlignment: CrossAxisAlignment.end,
-              children: [
-                Text(
-                  'Vew All',
-                  style: TextStyle(
-                    fontWeight: FontWeight.w600,
-                    fontSize: 12,
-                    color: Color(0XFFFFFFFF),
+            child: Padding(
+              padding: const EdgeInsets.all(4.0),
+              child: Container(
+                height: 28,
+                width: 80,
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(4.0),
+                  border: Border.all(
+                    color: Color(0XFFFFFFFF)
+                  )
+                ),
+                child: Center(
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      Text(
+                        ' Vew all',
+                        style: TextStyle(
+                          fontWeight: FontWeight.w600,
+                          fontSize: 12,
+                          color: Color(0XFFFFFFFF),
+                        ),
+                      ),
+                      SizedBox(width: 6.0),
+                      Icon(
+                        Icons.arrow_forward,
+                        size: 16.0,
+                        color: Color(0XFFFFFFFF),
+                      ),
+                    ],
                   ),
                 ),
-                SizedBox(width: 6.0),
-                Icon(
-                  Icons.arrow_forward,
-                  size: 16.0,
-                  color: Color(0XFFFFFFFF),
-                ),
-              ],
+              ),
             ),
+            onTap: () => print('View all from deal container view'),
           ),
         ],
       ),

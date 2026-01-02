@@ -41,7 +41,8 @@ class _SearchBarMenuViewState extends State<SearchBarMenuView> {
           hintStyle: TextStyle(
             
             color: Color(0XFFBBBBBB),
-            fontSize: 18,
+            fontSize: 14,
+            height: 20/14,
             fontWeight: FontWeight.w400,
           ),
           prefixIcon: Padding(
@@ -65,11 +66,11 @@ class _SearchBarMenuViewState extends State<SearchBarMenuView> {
           ),
           border: InputBorder.none,
           enabledBorder: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(12.0),
+            borderRadius: BorderRadius.circular(6.0),
             borderSide: BorderSide(color: Colors.transparent),
           ),
           focusedBorder: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(12.0),
+            borderRadius: BorderRadius.circular(6.0),
             borderSide: BorderSide(color: Colors.transparent),
           ),
         ),
